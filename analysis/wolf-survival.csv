@@ -1,0 +1,6 @@
+Model,Total Observed Days,Wolf Seats,Mean Observed Day,95% CI Low,95% CI High,Alive at Game End
+GPT-5.4 Mini,22,12,1.833333,1.666667,2.0,2
+Claude Haiku 5.5,25,12,2.083333,1.833333,2.333333,6
+Gemini 3.1 Flash Lite,23,12,1.916667,1.666667,2.166667,7
+DeepSeek V4.1 Flash,22,12,1.833333,1.666667,2.0,5
+Kimi K2.6,22,12,1.833333,1.583333,2.166667,5

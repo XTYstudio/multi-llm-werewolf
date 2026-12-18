@@ -1,0 +1,21 @@
+Model,Role,Wins,Seats,Win Rate,95% CI Low,95% CI High
+GPT-5.4 Mini,Werewolf,3,12,0.25,0.0,0.583333
+GPT-5.4 Mini,Villager,6,12,0.5,0.25,0.75
+GPT-5.4 Mini,Seer,3,6,0.5,0.166667,0.833333
+GPT-5.4 Mini,Witch,0,6,0.0,0.0,0.0
+Claude Haiku 5.5,Werewolf,8,12,0.666667,0.333333,0.916667
+Claude Haiku 5.5,Villager,7,12,0.583333,0.5,0.75
+Claude Haiku 5.5,Seer,2,6,0.333333,0.0,0.666667
+Claude Haiku 5.5,Witch,4,6,0.666667,0.333333,1.0
+Gemini 3.1 Flash Lite,Werewolf,7,12,0.583333,0.333333,0.833333
+Gemini 3.1 Flash Lite,Villager,6,12,0.5,0.166667,0.833333
+Gemini 3.1 Flash Lite,Seer,2,6,0.333333,0.0,0.666667
+Gemini 3.1 Flash Lite,Witch,4,6,0.666667,0.333333,1.0
+DeepSeek V4.1 Flash,Werewolf,6,12,0.5,0.25,0.75
+DeepSeek V4.1 Flash,Villager,6,12,0.5,0.25,0.75
+DeepSeek V4.1 Flash,Seer,3,6,0.5,0.166667,0.833333
+DeepSeek V4.1 Flash,Witch,6,6,1.0,1.0,1.0
+Kimi K2.6,Werewolf,6,12,0.5,0.166667,0.833333
+Kimi K2.6,Villager,5,12,0.416667,0.083333,0.75
+Kimi K2.6,Seer,5,6,0.833333,0.5,1.0
+Kimi K2.6,Witch,1,6,0.166667,0.0,0.5

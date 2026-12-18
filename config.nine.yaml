@@ -1,0 +1,20 @@
+game_language: en
+max_tokens: 3072
+max_calls_per_game: 90
+max_games: 1
+
+providers:
+  openrouter:
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+
+seats:
+  - {type: human}
+  - {type: ai, provider: openrouter, model: openai/gpt-6.1-terra, temperature: null}
+  - {type: ai, provider: openrouter, model: anthropic/claude-sonnet-5.5, temperature: null}
+  - {type: ai, provider: openrouter, model: google/gemini-3.8-flash, temperature: null}
+  - {type: ai, provider: openrouter, model: deepseek/deepseek-v4-pro-0813, temperature: null}
+  - {type: ai, provider: openrouter, model: moonshotai/kimi-k3.1-pro, temperature: null}
+  - {type: ai, provider: openrouter, model: openai/gpt-6.1-terra, temperature: null}
+  - {type: ai, provider: openrouter, model: google/gemini-3.8-flash, temperature: null}
+  - {type: ai, provider: openrouter, model: deepseek/deepseek-v4-pro-0813, temperature: null}
